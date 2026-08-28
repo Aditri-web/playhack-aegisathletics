@@ -1,6 +1,5 @@
-# Large dataset files (exceeding GitHub limit)
-*.csv
-!submission_playhack.csv
+# Ignore massive hourly files (>100MB)
+*hourly*.csv
 
 # Python caches
 __pycache__/
