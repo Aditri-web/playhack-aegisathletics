@@ -1,0 +1,12 @@
+# Large dataset files (exceeding GitHub limit)
+*.csv
+!submission_playhack.csv
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local environments
+venv/
+.env
+.DS_Store
